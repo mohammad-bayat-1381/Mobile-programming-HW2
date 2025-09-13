@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:HW2}",
+            "name": "Debug HW2",
+            "program": "${workspaceFolder:HW2}/.build/debug/HW2",
+            "preLaunchTask": "swift: Build Debug HW2"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:HW2}",
+            "name": "Release HW2",
+            "program": "${workspaceFolder:HW2}/.build/release/HW2",
+            "preLaunchTask": "swift: Build Release HW2"
+        }
+    ]
+}
